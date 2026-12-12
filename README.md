@@ -1,91 +1,124 @@
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-    <img alt="Guilherme Albuquerque — Ciência da Computação na SPTech" src="./assets/banner-dark.svg" width="100%" />
-  </picture>
-</div>
+# 👨‍💻 Guilherme Albuquerque
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/guilherme-albuquerque-13209742b/">
-    <img src="https://img.shields.io/badge/LinkedIn-Guilherme_Albuquerque-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/guilhermebalbuquerque/central-duck-studing">
-    <img src="https://img.shields.io/badge/Destaque-Central_Duck_Studing-18181B?style=flat-square&logo=rust&logoColor=FACC55" alt="Central Duck Studing" />
-  </a>
-  <a href="https://github.com/guilhermebalbuquerque/central-duck-studing/releases/latest">
-    <img src="https://img.shields.io/github/v/release/guilhermebalbuquerque/central-duck-studing?style=flat-square&label=Latest%20Release&color=16A34A" alt="Latest Release" />
-  </a>
-  <img src="https://img.shields.io/badge/SPTech-Ci%C3%AAncia_da_Computa%C3%A7%C3%A3o-334155?style=flat-square" alt="SPTech" />
+**`Desenvolvedor · Ciência da Computação`**
+
+Me chamo Guilherme Barbosa de Albuquerque, sou de São Paulo e atualmente estou cursando Ciência da Computação na **São Paulo Tech School (SPTech)**. Sou apaixonado por tecnologia e por construir sistemas seguros, APIs REST e aplicações desktop nativas — como o [Central Duck Studing](https://github.com/guilhermebalbuquerque/central-duck-studing), um organizador acadêmico multiplataforma escrito 100% em Rust.
+
+<p align="left">
+    <a href="https://www.linkedin.com/in/guilherme-albuquerque-13209742b/">
+        <img
+            alt="LinkedIn"
+            title="Conecte-se comigo no LinkedIn"
+            src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
+        />
+    </a>
+    <a href="https://github.com/guilhermebalbuquerque/central-duck-studing/releases/latest">
+        <img
+            alt="Central Duck Studing"
+            title="Projeto em destaque: Central Duck Studing"
+            src="https://img.shields.io/badge/Central_Duck-v0.1.0-E05D44?style=for-the-badge&logo=rust&logoColor=white"
+        />
+    </a>
+    <a href="https://github.com/guilhermebalbuquerque?tab=repositories&sort=stargazers">
+        <img
+            alt="Total de estrelas"
+            title="Total de estrelas GitHub"
+            src="https://custom-icon-badges.demolab.com/github/stars/guilhermebalbuquerque?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
+        />
+    </a>
+    <a href="https://github.com/guilhermebalbuquerque?tab=followers">
+        <img
+            alt="Seguidores"
+            title="Me siga no GitHub"
+            src="https://custom-icon-badges.demolab.com/github/followers/guilhermebalbuquerque?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
+        />
+    </a>
 </p>
 
 ---
 
-### `$ whoami`
+### 🤖 Linguagens e Tecnologias
 
-Estudante de **Ciência da Computação** na **São Paulo Tech School (SPTech)**, apaixonado por construir sistemas confiáveis, APIs seguras e ferramentas desktop nativas.
+<p align="left">
+  <img
+      alt="Rust"
+      title="Rust"
+      width="30"
+      src="./assets/rust-icon.svg"
+  />&nbsp;&nbsp;
+  <img
+      alt="Java"
+      title="Java"
+      width="30"
+      src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg"
+  />&nbsp;&nbsp;
+  <img
+      alt="Python"
+      title="Python"
+      width="30"
+      src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
+  />&nbsp;&nbsp;
+  <img
+      alt="JavaScript"
+      title="JavaScript"
+      width="30"
+      src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
+  />&nbsp;&nbsp;
+  <img
+      alt="PostgreSQL"
+      title="PostgreSQL"
+      width="30"
+      src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg"
+  />&nbsp;&nbsp;
+  <img
+      alt="Docker"
+      title="Docker"
+      width="30"
+      src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg"
+  />&nbsp;&nbsp;
+  <img
+      alt="Linux"
+      title="Linux"
+      width="30"
+      src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg"
+  />&nbsp;&nbsp;
+  <img
+      alt="HTML"
+      title="HTML"
+      width="30"
+      src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"
+  />&nbsp;&nbsp;
+  <img
+      alt="CSS"
+      title="CSS"
+      width="30"
+      src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"
+  />&nbsp;&nbsp;
+  <img
+      alt="Git"
+      title="Git"
+      width="30"
+      src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg"
+  />&nbsp;&nbsp;
+  <img
+      alt="GitHub Actions"
+      title="GitHub Actions"
+      width="30"
+      src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg"
+  />
+</p>
 
-- Construindo atualmente o [**Central Duck Studing**](https://github.com/guilhermebalbuquerque/central-duck-studing) — um organizador acadêmico multiplataforma escrito **100% em Rust** (cliente desktop nativo em `iced`, API REST em `Axum + SQLx` e PostgreSQL com TLS).
-- Foco em **engenharia limpa, segurança por design, testes automatizados e CI/CD**.
-- Trabalhando com **Rust, Java, Python, JavaScript, PostgreSQL, Docker e Linux**.
+### 📊 Estatísticas
 
----
-
-### Projeto em Destaque — Central Duck Studing
-
-<div align="center">
-  <a href="https://github.com/guilhermebalbuquerque/central-duck-studing">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/guilhermebalbuquerque/central-duck-studing/main/docs/screenshots/dark-mode.png" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/guilhermebalbuquerque/central-duck-studing/main/docs/screenshots/light-mode.png" />
-      <img src="https://raw.githubusercontent.com/guilhermebalbuquerque/central-duck-studing/main/docs/screenshots/dark-mode.png" alt="Central Duck Studing — Interface Desktop Nativa" width="92%" />
-    </picture>
-  </a>
-</div>
-
-<br />
-
-| Arquitetura | Destaques de Engenharia |
-| :--- | :--- |
-| **Desktop Nativo (`iced 0.13`)** | Windows & Linux sem Electron, temas Claro/Escuro salvos no cofre do SO (`keyring`), Farol Semáforo e simulador de notas *"E se?"* |
-| **API REST (`Axum 0.8 + SQLx 0.8`)** | PostgreSQL (Neon TLS), Argon2id, sessões opacas de 256 bits revogáveis, rate limit e container Docker não-root no Render |
-| **Qualidade & Entrega** | 34 testes automatizados nos 3 crates, importador transacional do Moodle e GitHub Releases automáticas (`.zip`, `.tar.gz` e `SHA256SUMS`) |
-
----
-
-### Projetos Selecionados
-
-| Projeto | Stack | Descrição |
-| :--- | :--- | :--- |
-| [**central-duck-studing**](https://github.com/guilhermebalbuquerque/central-duck-studing) | `Rust` `Axum` `SQLx` `iced` `PostgreSQL` | Organizador acadêmico multiplataforma com calculadora hierárquica de notas e motor explicável de prioridade diária. |
-| [**datalumini-project**](https://github.com/guilhermebalbuquerque/datalumini-project) | `HTML` `CSS` `JavaScript` | Aplicação web e apresentação do projeto DataLumini desenvolvido na SPTech. |
-| [**ThermoChain**](https://github.com/Carlos-Eduardo-de-Arruda-Chaves/ThermoChain) | `JavaScript` `Web` `IoT` | Plataforma colaborativa para monitoramento e acompanhamento de temperatura em cadeia fria. |
-| [**site-institucional-AirPulse**](https://github.com/AirPulse-sptech/site-institucional-AirPulse) | `JavaScript` `HTML` `CSS` | Site institucional e camada web do projeto acadêmico AirPulse (SPTech). |
-| [**InfraTech — ETL**](https://github.com/INFRATECH-GRUPO04/etl) | `Python` `ETL` `Dados` | Pipeline de extração, transformação e carga de dados desenvolvido na organização InfraTech. |
-| [**Projeto-vinland-saga**](https://github.com/guilhermebalbuquerque/Projeto-vinland-saga) | `JavaScript` `HTML` `CSS` | Projeto web interativo temático com lógica front-end e identidade visual própria. |
-
----
-
-### Stack & Ferramentas
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust,java,py,js,postgres,docker,linux,html,css,git,githubactions&perline=6&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=rust,java,py,js,postgres,docker,linux,html,css,git,githubactions&perline=6&theme=light" />
-    <img src="https://skillicons.dev/icons?i=rust,java,py,js,postgres,docker,linux,html,css,git,githubactions&perline=6&theme=dark" alt="Stack: Rust, Java, Python, JavaScript, PostgreSQL, Docker, Linux, HTML, CSS, Git, GitHub Actions" />
-  </picture>
-</div>
-
-<br />
-
-| Categoria | Tecnologias |
-| :--- | :--- |
-| **Linguagens** | Rust · Java · Python · JavaScript · SQL · HTML & CSS |
-| **Backend & Dados** | Axum · SQLx · PostgreSQL · REST APIs · Argon2id · ETL |
-| **Desktop & Infra** | iced (Rust GUI) · Docker · Linux · Git · GitHub Actions |
-
----
-
-<p align="center">
-  <sub>Vamos conversar? Me encontre no <a href="https://www.linkedin.com/in/guilherme-albuquerque-13209742b/">LinkedIn</a> ou explore meus repositórios fixados abaixo.</sub>
+<p align="left">
+  <img
+    alt="GitHub Stats"
+    height="190"
+    src="https://github-readme-stats.vercel.app/api?username=guilhermebalbuquerque&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br"
+  />
+  <img
+    alt="Tecnologias mais usadas"
+    height="190"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=guilhermebalbuquerque&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9"
+  />
 </p>
